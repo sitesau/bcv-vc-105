@@ -1,0 +1,22 @@
+{
+  "wheel_id": 119,
+  "slug": "bcv-vc-105",
+  "project": "brisbane-conveyancers-refinancing-bv-105",
+  "parent_t1_ref": "bcv-vc-001",
+  "node_role": "feeder",
+  "money_target": "brisbaneconveyancers.net.au",
+  "primary_kw": "brisbane conveyancers refinancing",
+  "intended_url": "https://aumedia.neocities.org/brisbane-conveyancers-refinancing-bv-105/index.html",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bcv-vc-150/",
+      "anchor": "brisbane conveyancers",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://sitesau.github.io/bcv-vc-150/",
+      "anchor": "brisbane conveyancers",
+      "rel": "follow"
+    }
+  ]
+}
